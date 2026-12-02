@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174ea6">
+<title>Latihan Interaktif Informatika Kelas VIII</title>
+<style>
+:root{--blue:#174ea6;--light:#eef4ff;--ink:#182230;--muted:#5e6b7a;--line:#d9e1ec;--green:#16834a}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(135deg,#174ea6,#2878ce);color:white;padding:28px 16px}
+header .wrap,main{max-width:850px;margin:auto}
+h1{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.2;margin:0 0 8px}
+.sub{opacity:.92;margin:0}
+main{padding:16px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 3px 12px #152b4d0b}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px}
+.stat{background:#ffffff20;border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:1.35rem}
+h2{font-size:1.25rem;margin:0 0 8px}
+h3{font-size:1.03rem;margin:0 0 10px}
+.small{color:var(--muted);font-size:.9rem}
+.question{padding:16px 0;border-bottom:1px solid var(--line)}
+.question:last-child{border:0}
+.qtitle{font-weight:650;margin-bottom:10px}
+.option{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;margin:4px 0;background:#f8faff}
+.option:active{background:var(--light)}
+input[type=radio],input[type=checkbox]{width:19px;height:19px;flex:0 0 19px;margin:2px 0 0;accent-color:var(--blue)}
+textarea{width:100%;min-height:125px;border:1px solid #bdc9d8;border-radius:10px;padding:12px;font:inherit;resize:vertical}
+button{border:0;border-radius:11px;padding:13px 16px;font:600 1rem system-ui;cursor:pointer}
+.primary{background:var(--blue);color:white;width:100%}
+.secondary{background:#eaf0f8;color:#18365d;width:100%;margin-top:9px}
+.progress{height:9px;background:#e7edf5;border-radius:20px;overflow:hidden;margin-top:8px}
+.progress span{display:block;height:100%;background:var(--green);width:0}
+.result{background:#effaf3;border:1px solid #b9e3c8;border-radius:12px;padding:15px;margin-top:14px}
+.key{display:none;background:#f6f8fb;border-radius:10px;padding:12px;margin-top:12px}
+footer{text-align:center;color:var(--muted);padding:24px 12px;font-size:.85rem}
+@media(max-width:520px){header{padding:22px 15px}.stats{grid-template-columns:repeat(2,1fr)}main{padding:10px}.card{padding:14px;border-radius:13px}.option{padding:10px 8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Prediksi SAS Informatika Kelas VIII</h1>
+<p class="sub">Semester Ganjil • Tahun Pelajaran 2026/2027</p>
+<div class="stats">
+<div class="stat"><b>20</b><span>Pilihan ganda</span></div>
+<div class="stat"><b>4</b><span>PG kompleks</span></div>
+<div class="stat"><b>4</b><span>Benar–salah</span></div>
+<div class="stat"><b>2</b><span>Essay</span></div>
+</div>
+</div></header>
+<main>
+<section class="card">
+<h2>Petunjuk pengerjaan</h2>
+<ul>
+<li>Nomor 1–20: pilih satu jawaban.</li>
+<li>Nomor 21–24: pilih semua jawaban yang benar.</li>
+<li>Nomor 25–28: pilih Benar atau Salah.</li>
+<li>Nomor 29–30: tulis jawaban pada kolom essay.</li>
+</ul>
+<div class="small">Latihan ini dapat dibuka melalui browser HP, tablet, atau komputer. Jawaban diperiksa langsung di perangkat.</div>
+<div style="margin-top:14px"><b>Progres pengisian</b><span id="progressText" style="float:right">0/30</span><div class="progress"><span id="progressBar"></span></div></div>
+</section>
+<form id="quiz">
+<section class="card"><h2>Bagian A – Pilihan Ganda</h2><p class="small">Nomor 1–20 • Pilih satu jawaban paling tepat.</p><div id="single"></div></section>
+<section class="card"><h2>Bagian B – Pilihan Ganda Kompleks</h2><p class="small">Nomor 21–24 • Bisa lebih dari satu jawaban benar.</p><div id="multi"></div></section>
+<section class="card"><h2>Bagian C – Benar atau Salah</h2><p class="small">Nomor 25–28.</p><div id="tf"></div></section>
+<section class="card"><h2>Bagian D – Essay</h2>
+<div class="question"><div class="qtitle">29. Algoritma IF–THEN–ELSE</div>
+<p>Sebuah gudang sekolah memiliki dua jenis barang. Batas minimum buku adalah 20 buah dan pensil 50 buah. Jika stok kurang dari batas minimum, statusnya “Harus Ditambah”. Jika sama dengan atau lebih, statusnya “Stok Aman”. Stok buku 15 buah dan pensil 60 buah.</p>
+<p>Tuliskan status masing-masing barang dan algoritma sederhana menggunakan IF–THEN–ELSE.</p>
+<textarea name="q29" placeholder="Tuliskan jawaban nomor 29..."></textarea></div>
+<div class="question"><div class="qtitle">30. Rancangan Sistem Perpustakaan Digital</div>
+<p>Sekolah akan membuat sistem informasi perpustakaan digital. Rancangan harus mengintegrasikan Hardware (input, process, output, storage), Software (sistem operasi dan aplikasi perpustakaan), serta Brainware (petugas, administrator, dan siswa).</p>
+<p>Buat rancangan sederhana yang menjelaskan hubungan ketiga komponen dan alur kerja peminjaman buku digital.</p>
+<textarea name="q30" placeholder="Tuliskan rancangan dan alur kerja nomor 30..."></textarea></div>
+</section>
+<div class="card">
+<button class="primary" type="button" onclick="gradeQuiz()">Periksa Jawaban dan Hitung Nilai</button>
+<button class="secondary" type="button" onclick="toggleKey()">Kunci jawaban muncul setelah memeriksa</button>
+<div id="result" aria-live="polite"></div>
+<div id="key" class="key">
+<h3>Kunci jawaban nomor 1–28</h3>
+<p><b>Pilihan ganda:</b> 1 B, 2 A, 3 C, 4 B, 5 C, 6 B, 7 A, 8 C, 9 B, 10 A, 11 C, 12 B, 13 A, 14 D, 15 C, 16 B, 17 A, 18 C, 19 B, 20 D.</p>
+<p><b>PG kompleks:</b> 21 A, B, D • 22 A, C, D • 23 A, B, C • 24 A, B, D.</p>
+<p><b>Benar–salah:</b> 25 Benar • 26 Salah • 27 Benar • 28 Benar.</p>
+<h3>Pedoman essay</h3>
+<p><b>29.</b> Buku: Harus Ditambah (15 kurang dari 20). Pensil: Stok Aman (60 lebih dari 50). Gunakan kondisi IF stok kurang dari batas minimum THEN “Harus Ditambah” ELSE “Stok Aman”.</p>
+<p><b>30.</b> Jawaban memuat perangkat input, pemroses, output, penyimpanan, sistem operasi, aplikasi perpustakaan, serta peran petugas, administrator, dan siswa dalam proses peminjaman.</p>
+</div>
+</div>
+</form>
+</main>
+<footer>Prediksi latihan berdasarkan kisi-kisi Informatika Kelas VIII yang diberikan. Bukan naskah soal resmi.</footer>
+<script>
+const single=[
+["Dalam sebuah industri kreatif, pembuatan film animasi membutuhkan banyak pekerjaan, seperti membuat karakter, latar, suara, dan gerakan. Tim membagi pekerjaan besar menjadi beberapa bagian kecil. Pilar yang digunakan adalah …",["Abstraksi","Dekomposisi","Algoritma","Pengenalan pola"]],
+["Data siswa disusun dalam tabel dengan kolom nama, kelas, dan nilai. Bentuk penyusunan data tersebut disebut …",["Data terstruktur","Data tidak terstruktur","Data acak","Data bebas"]],
+["Guru menemukan bahwa siswa yang rajin mengerjakan latihan biasanya memiliki nilai ujian lebih baik. Kegiatan menemukan kesamaan tersebut disebut …",["Dekomposisi","Abstraksi","Pengenalan pola","Algoritma"]],
+["Mengapa perlu berlatih mengolah data kecil sebelum data sangat banyak?",["Agar tidak perlu komputer","Agar memahami langkah dan kesalahan sebelum diterapkan pada data besar","Agar data tidak terstruktur","Agar semua data dihapus"]],
+["Komponen komputer yang menjadi otak utama untuk memproses instruksi adalah …",["Monitor","Keyboard","CPU","Printer"]],
+["Penulisan langkah algoritma dengan bahasa manusia sederhana dan menyerupai struktur pemrograman disebut …",["Flowchart","Pseudocode","Database","Hardware"]],
+["Orang yang merancang logika program, menulis kode, dan memperbaiki kesalahan disebut …",["Programmer","Operator","End user","Teknisi jaringan"]],
+["Pada sistem kasir digital, huruf P dalam siklus IPOS menunjukkan …",["Input","Output","Process","Storage"]],
+["Sistem operasi yang dikenal sebagai perangkat lunak sumber terbuka adalah …",["Windows","Linux","macOS","iOS"]],
+["Mengambil informasi penting dan mengabaikan informasi yang tidak berkaitan merupakan …",["Abstraksi","Dekomposisi","Pengenalan pola","Pengurutan"]],
+["Perbedaan utama data terstruktur dan tidak terstruktur adalah …",["Data terstruktur selalu gambar","Data tidak terstruktur selalu angka","Data terstruktur memiliki format dan susunan jelas","Keduanya tidak dapat diolah"]],
+["RAM bersifat volatile. Artinya …",["Data tersimpan permanen","Data di RAM hilang ketika daya komputer dimatikan","RAM tidak dapat digunakan CPU","RAM hanya menyimpan gambar"]],
+["Mengapa sistem operasi harus tersedia sebelum aplikasi dijalankan?",["Mengelola perangkat keras dan menyediakan layanan bagi aplikasi","Berfungsi sebagai monitor","Aplikasi menggantikan CPU","Hanya untuk menyimpan foto"]],
+["Data nilai: 78, 65, 90, 72, 60. Nilai terendah adalah …",["65","72","78","60"]],
+["Dari 20 siswa, 16 memperoleh nilai minimal KKM. Persentase ketuntasan adalah …",["60%","70%","80%","90%"]],
+["Nilai lima siswa: 70, 80, 75, 85, 90. Rata-ratanya adalah …",["75","80","85","90"]],
+["Data diurutkan secara descending. Artinya …",["Nilai tertinggi ke terendah","Nilai terendah ke tertinggi","Nama A ke Z","Berdasarkan nama"]],
+["Laptop lambat saat rendering video. RAM kecil dan prosesor menangani banyak instruksi. Kesimpulan tepat …",["Monitor penyebab utama","Keyboard tidak mampu mengirim data","Keterbatasan RAM dan pemrosesan dapat memperlambat pekerjaan","Speaker terlalu kecil"]],
+["Laptop menggunakan HDD dan lambat membuka aplikasi. Upgrade yang membantu mempercepat akses penyimpanan adalah …",["Mengganti monitor","Mengganti HDD dengan SSD","Mengganti mouse","Menghapus sistem operasi"]],
+["Presentasi video di aula besar membutuhkan perangkat output tambahan berupa …",["Keyboard dan mouse","Scanner dan mikrofon","Flashdisk dan RAM","Proyektor dan speaker"]]
+];
+const multi=[
+["Guru ingin mencari siswa yang memiliki nilai di atas rata-rata kelas. Langkah tepat …",["Menghitung rata-rata nilai seluruh siswa","Membandingkan nilai setiap siswa dengan rata-rata","Menghapus data siswa bernilai rendah","Memilih siswa dengan nilai lebih tinggi dari rata-rata"]],
+["Dalam menentukan juara kelas berdasarkan akumulasi nilai tugas, langkah dekomposisi dan abstraksi yang tepat …",["Memisahkan data nilai berdasarkan jenis tugas","Memasukkan semua informasi yang tidak berhubungan","Memilih informasi nilai yang diperlukan","Menghitung total nilai setiap siswa"]],
+["Laptop lambat ketika mengolah video. Faktor teknis penyebab …",["Kapasitas RAM terbatas","Kecepatan akses HDD lambat","Banyak aplikasi berjalan bersamaan membebani sumber daya","Warna casing laptop"]],
+["Upgrade perangkat keras yang dapat membantu kinerja komputer …",["Menambah kapasitas RAM sesuai kebutuhan","Mengganti HDD dengan SSD","Mengganti wallpaper desktop","Menggunakan prosesor sesuai kebutuhan"]]
+];
+const tf=[
+["Dalam pengolahan nilai ujian, membagi pekerjaan menjadi beberapa tahap merupakan dekomposisi, memilih informasi penting merupakan abstraksi, dan menyusun langkah pengolahan merupakan algoritma.",true],
+["Pada flowchart, simbol belah ketupat digunakan untuk proses, sedangkan persegi panjang digunakan untuk keputusan.",false],
+["Dalam membuat jadwal piket, membagi tugas berdasarkan kelompok merupakan dekomposisi. Menemukan kesamaan jadwal membantu pengenalan pola.",true],
+["Dalam siklus IPOS, data diproses oleh CPU. RAM bersifat volatile sehingga data di dalamnya dapat hilang ketika komputer kehilangan daya.",true]
+];
+const keys={single:["B","A","C","B","C","B","A","C","B","A","C","B","A","D","C","B","A","C","B","D"],multi:[["A","B","D"],["A","C","D"],["A","B","C"],["A","B","D"]],tf:[true,false,true,true]};
+const letters=["A","B","C","D"];
+function render(){
+ single.forEach((q,i)=>document.querySelector("#single").insertAdjacentHTML("beforeend",questionHTML(i+1,q[0],q[1],"radio")));
+ multi.forEach((q,i)=>document.querySelector("#multi").insertAdjacentHTML("beforeend",questionHTML(i+21,q[0],q[1],"checkbox")));
+ tf.forEach((q,i)=>document.querySelector("#tf").insertAdjacentHTML("beforeend",`<div class="question"><div class="qtitle">${i+25}. ${q[0]}</div>${["Benar","Salah"].map((v,j)=>`<label class="option"><input type="radio" name="q${i+25}" value="${j===0}"> ${v}</label>`).join("")}</div>`));
+ document.querySelectorAll("input,textarea").forEach(el=>el.addEventListener("change",updateProgress));
+}
+function questionHTML(n,title,opts,type){return `<div class="question"><div class="qtitle">${n}. ${title}</div>${opts.map((v,j)=>`<label class="option"><input type="${type}" name="q${n}" value="${letters[j]}"> ${letters[j]}. ${v}</label>`).join("")}</div>`}
+function updateProgress(){
+ let count=0;
+ for(let i=1;i<=28;i++){if(document.querySelectorAll(`[name=q${i}]:checked`).length)count++}
+ for(let i=29;i<=30;i++){if(document.querySelector(`[name=q${i}]`).value.trim())count++}
+ document.getElementById("progressText").textContent=count+"/30";
+ document.getElementById("progressBar").style.width=(count/30*100)+"%";
+}
+function selected(n){return [...document.querySelectorAll(`[name=q${n}]:checked`)].map(x=>x.value)}
+function gradeQuiz(){
+ let score=0,answered=0,details=[];
+ for(let i=1;i<=20;i++){let s=selected(i);if(s.length)answered++;if(s[0]===keys.single[i-1])score++;else details.push(i)}
+ for(let i=21;i<=24;i++){let s=selected(i).sort(),k=[...keys.multi[i-21]].sort();if(s.length)answered++;if(JSON.stringify(s)===JSON.stringify(k))score++;else details.push(i)}
+ for(let i=25;i<=28;i++){let s=selected(i);if(s.length)answered++;if((s[0]==="true")===keys.tf[i-25])score++;else details.push(i)}
+ let essay=0;for(let i=29;i<=30;i++)if(document.querySelector(`[name=q${i}]`).value.trim())essay++;
+ const obj=Math.round(score/28*70*100)/100; window.lastObjectiveScore=obj;
+ document.getElementById("result").innerHTML=`<div class="result"><h3>Hasil latihan</h3><div style="font-size:2rem;font-weight:750;color:#16834a">${obj.toFixed(1)}/70</div><b>Skor pilihan objektif: ${score} dari 28 benar</b><p>Terisi: ${answered} dari 28 soal objektif. Essay terisi: ${essay}/2.</p><p>${details.length?"Periksa kembali nomor: "+details.join(", "):"Semua jawaban objektif benar!"}</p><hr><h3>Penilaian essay</h3><p class="small">Nilai essay dapat diisi guru atau digunakan untuk penilaian mandiri. Masing-masing essay bernilai maksimal 15 poin.</p><label>Skor nomor 29 (0–15)<input id="essay29score" type="number" min="0" max="15" value="0" style="display:block;width:100%;padding:10px;margin:5px 0 12px;border:1px solid #bdc9d8;border-radius:8px"></label><label>Skor nomor 30 (0–15)<input id="essay30score" type="number" min="0" max="15" value="0" style="display:block;width:100%;padding:10px;margin:5px 0 12px;border:1px solid #bdc9d8;border-radius:8px"></label><button class="primary" type="button" onclick="calculateFinal()">Hitung Nilai Akhir</button><div id="finalScore" style="margin-top:10px"></div></div>`;
+ const keyHTML=`<h3>Kunci jawaban lengkap</h3><p><b>Nomor 1–20:</b> ${keys.single.map((v,i)=>(i+1)+". "+v).join(" • ")}</p><p><b>Nomor 21–24:</b> 21. A, B, D • 22. A, C, D • 23. A, B, C • 24. A, B, D.</p><p><b>Nomor 25–28:</b> 25. Benar • 26. Salah • 27. Benar • 28. Benar.</p><h3>Pedoman jawaban essay</h3><p><b>29.</b> Buku: Harus Ditambah karena 15 kurang dari 20. Pensil: Stok Aman karena 60 lebih dari 50. Algoritma: IF stok kurang dari batas minimum THEN “Harus Ditambah” ELSE “Stok Aman”.</p><p><b>30.</b> Rancangan memuat hardware input, process, output, storage; software berupa sistem operasi dan aplikasi perpustakaan; brainware berupa petugas, administrator, dan siswa. Alur: siswa mencari buku dan mengajukan peminjaman melalui aplikasi, sistem memeriksa ketersediaan, menyimpan transaksi, lalu menampilkan status peminjaman.</p>`;
+ document.getElementById("key").innerHTML=keyHTML;
+ document.getElementById("key").style.display="block";
+}
+function calculateFinal(){
+ let a=Math.max(0,Math.min(15,Number(document.getElementById("essay29score").value)||0));
+ let b=Math.max(0,Math.min(15,Number(document.getElementById("essay30score").value)||0));
+ document.getElementById("finalScore").innerHTML=`<div style="background:#eaf3ff;padding:12px;border-radius:10px"><b>Nilai akhir: ${((window.lastObjectiveScore||0)+a+b).toFixed(1)}/100</b><br><span class="small">Objektif ${window.lastObjectiveScore||0}/70 + Essay ${a+b}/30</span></div>`;
+}
+function toggleKey(){let k=document.getElementById("key");k.style.display=k.style.display==="block"?"none":"block"}
+render();
+</script>
+</body>
+</html>
